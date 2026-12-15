@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cq08vakt81t43"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_g4v7s"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(64, 64)
+
+[node name="Player" type="CharacterBody2D" unique_id=1028827650]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=146863311]
+scale = Vector2(64, 64)
+texture = SubResource("PlaceholderTexture2D_g4v7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1391119923]
+shape = SubResource("RectangleShape2D_yf5fn")
