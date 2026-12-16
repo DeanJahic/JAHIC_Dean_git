@@ -1,8 +1,12 @@
 [gd_scene format=3 uid="uid://6oj5n10ngxi1"]
 
 [ext_resource type="PackedScene" uid="uid://cq08vakt81t43" path="res://Scenes/player.tscn" id="1_jjgbg"]
+[ext_resource type="PackedScene" uid="uid://c6jow8vwjjm2k" path="res://Scenes/target.tscn" id="2_bo1nx"]
 
 [node name="Main" type="Node2D" unique_id=14454483]
 
 [node name="Player" parent="." unique_id=1028827650 instance=ExtResource("1_jjgbg")]
 position = Vector2(579, 332)
+
+[node name="Target" parent="." unique_id=1627344123 instance=ExtResource("2_bo1nx")]
+position = Vector2(935, 132)
