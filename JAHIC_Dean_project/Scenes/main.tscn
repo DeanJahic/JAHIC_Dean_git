@@ -1,12 +1,22 @@
 [gd_scene format=3 uid="uid://6oj5n10ngxi1"]
 
+[ext_resource type="Script" uid="uid://1xn45pg5bnfw" path="res://Scripts/main.gd" id="1_8gbba"]
 [ext_resource type="PackedScene" uid="uid://cq08vakt81t43" path="res://Scenes/player.tscn" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://c6jow8vwjjm2k" path="res://Scenes/target.tscn" id="2_bo1nx"]
 
 [node name="Main" type="Node2D" unique_id=14454483]
+script = ExtResource("1_8gbba")
 
 [node name="Player" parent="." unique_id=1028827650 instance=ExtResource("1_jjgbg")]
 position = Vector2(579, 332)
 
 [node name="Target" parent="." unique_id=1627344123 instance=ExtResource("2_bo1nx")]
 position = Vector2(935, 132)
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1932198162]
+
+[node name="ScoreLabel" type="Label" parent="HUD" unique_id=1759915548]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 32
+text = "Score : 0"
