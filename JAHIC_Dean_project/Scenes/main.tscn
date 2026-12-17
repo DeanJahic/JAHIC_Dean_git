@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://1xn45pg5bnfw" path="res://Scripts/main.gd" id="1_8gbba"]
 [ext_resource type="PackedScene" uid="uid://cq08vakt81t43" path="res://Scenes/player.tscn" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://c6jow8vwjjm2k" path="res://Scenes/target.tscn" id="2_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://uba7fjty7x0c" path="res://Scenes/obstacle.tscn" id="4_jjvhh"]
 
 [node name="Main" type="Node2D" unique_id=14454483]
 script = ExtResource("1_8gbba")
@@ -20,3 +21,6 @@ offset_right = 40.0
 offset_bottom = 23.0
 theme_override_font_sizes/font_size = 32
 text = "Score : 0"
+
+[node name="Obstacle" parent="." unique_id=607625958 instance=ExtResource("4_jjvhh")]
+position = Vector2(239, 248)
