@@ -1,21 +1,20 @@
 [gd_scene format=3 uid="uid://uba7fjty7x0c"]
 
 [ext_resource type="Script" uid="uid://mduixw41aq5m" path="res://Scripts/obstacle.gd" id="1_15o2q"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_g4v7s"]
-size = Vector2(56, 56)
+[ext_resource type="Texture2D" uid="uid://cwpdw3stqv8x0" path="res://Assets/PNG/Cars/truck.png" id="2_2p81s"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(56, 56)
+size = Vector2(57, 23)
 
 [node name="Obstacle" type="Area2D" unique_id=607625958]
 script = ExtResource("1_15o2q")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1709648825]
 self_modulate = Color(0, 0.94571656, 0.9537044, 1)
-texture = SubResource("PlaceholderTexture2D_g4v7s")
+texture = ExtResource("2_2p81s")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1142443058]
+position = Vector2(-0.5, -0.5)
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

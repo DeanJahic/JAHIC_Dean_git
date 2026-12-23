@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://cq08vakt81t43"]
 
 [ext_resource type="Script" uid="uid://cem4c3oq57j25" path="res://Scripts/player.gd" id="1_v0iea"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_g4v7s"]
-size = Vector2(64, 64)
+[ext_resource type="Texture2D" uid="uid://ddwlm4rnbpc4x" path="res://Assets/PNG/Cars/vintage.png" id="2_cvnsp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
-size = Vector2(64, 64)
+size = Vector2(72, 23)
 
 [node name="Player" type="CharacterBody2D" unique_id=1028827650]
 script = ExtResource("1_v0iea")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=146863311]
-texture = SubResource("PlaceholderTexture2D_g4v7s")
+scale = Vector2(2, 2)
+texture = ExtResource("2_cvnsp")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1391119923]
+position = Vector2(1, -0.5)
 shape = SubResource("RectangleShape2D_yf5fn")
