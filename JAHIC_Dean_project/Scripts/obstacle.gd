@@ -3,6 +3,9 @@ extends Area2D
 #La vitesse de l'obstacle
 @export var speed : float = 200.0
 
+# on déclare le signal "hit"
+signal hit 
+
 #direction initiale de l'obstacle, normalisé pour faire 1
 var direction : Vector2 = Vector2(1, 0.6).normalized()
 
@@ -18,3 +21,12 @@ func _physics_process(delta: float) -> void:
 	if position.y < 28 or position.y > 648 -28 :
 		direction.y = -direction.y
 	
+
+
+func _on_body_entered(body: Node2D) -> void:
+	
+	if body.name == "Player" :
+		print("touché")
+	#quand le joueur rentre en collision avec l'obstacle, on émet let signal "hit"
+	hit.emit()
+	pass # Replace with function body.
