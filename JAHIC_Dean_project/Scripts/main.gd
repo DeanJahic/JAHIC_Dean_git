@@ -32,6 +32,8 @@ func _ready() -> void:
 
 func _on_target_collected() -> void:
 	
+	#on joue le son
+	$CoinSound.play()
 	#On rajoute un point au score à chaque collision
 	score += 1
 	score_label.text = "Score : " + str(score)
@@ -44,9 +46,17 @@ func _on_target_collected() -> void:
 	
 #fonction qui permet de gérer la perte de points de vie à la collision avec l'obstacle. La variable lives est clampé pour ne jamais descendre en dessous de 0.
 func _on_obstacle_hit() -> void:
+	
+	if state != State.PLAYING:
+		return
 	if invicible:
 		return
 	invicible = true
+	var tween := create_tween()
+	tween.set_loops(5)
+	tween.tween_property($Player, "modulate:a", 0.3, 0.1)
+	tween.tween_property($Player, "modulate:a", 1.0, 0.1)
+	$HitSound.play()
 	lives = clampi(lives -1, 0, 3)
 	lives_label.text = "Vies: " + str(lives)
 	print("Vies restantes: ", lives)

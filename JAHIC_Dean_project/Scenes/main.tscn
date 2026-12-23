@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://cq08vakt81t43" path="res://Scenes/player.tscn" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://c6jow8vwjjm2k" path="res://Scenes/target.tscn" id="2_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://uba7fjty7x0c" path="res://Scenes/obstacle.tscn" id="4_jjvhh"]
+[ext_resource type="AudioStream" uid="uid://bkp7xla7qgbjo" path="res://Assets/Audio/confirmation_002.ogg" id="5_kry3j"]
+[ext_resource type="AudioStream" uid="uid://bvnjusv6s6ha2" path="res://Assets/Audio/error_006.ogg" id="6_21xkr"]
 
 [node name="Main" type="Node2D" unique_id=14454483]
 script = ExtResource("1_8gbba")
@@ -83,6 +85,12 @@ speed = 600.0
 [node name="Obstacle6" parent="." unique_id=1785404156 instance=ExtResource("4_jjvhh")]
 position = Vector2(464, 563)
 speed = 800.0
+
+[node name="CoinSound" type="AudioStreamPlayer" parent="." unique_id=2021557314]
+stream = ExtResource("5_kry3j")
+
+[node name="HitSound" type="AudioStreamPlayer" parent="." unique_id=1417921702]
+stream = ExtResource("6_21xkr")
 
 [connection signal="pressed" from="HUD/RestartButton" to="." method="_on_restart_button_pressed"]
 [connection signal="hit" from="Obstacle2" to="." method="_on_obstacle_2_hit"]
