@@ -60,6 +60,8 @@ func _on_obstacle_hit() -> void:
 
 #fonction qui permet de restart la scene actuelle une fois qu'on presse le bouton
 func _on_restart_button_pressed() -> void:
+	#on enlève la pause et on restart la scène
+	get_tree().paused = false
 	get_tree().reload_current_scene()
 	pass # Replace with function body.
 
@@ -67,3 +69,25 @@ func _game_over() -> void:
 	state = State.GAME_OVER
 	game_over_label.visible = true
 	restart_button.visible = true
+	#on met en pause le jeu
+	get_tree().paused = true
+
+
+func _on_obstacle_2_hit() -> void:
+	_on_obstacle_hit()
+
+
+func _on_obstacle_3_hit() -> void:
+	_on_obstacle_hit()
+
+
+func _on_obstacle_4_hit() -> void:
+	_on_obstacle_hit()
+
+
+func _on_obstacle_5_hit() -> void:
+	_on_obstacle_hit()
+
+
+func _on_obstacle_6_hit() -> void:
+	_on_obstacle_hit()

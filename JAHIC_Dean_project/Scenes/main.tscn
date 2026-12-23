@@ -10,6 +10,7 @@ script = ExtResource("1_8gbba")
 
 [node name="Player" parent="." unique_id=1028827650 instance=ExtResource("1_jjgbg")]
 position = Vector2(339, 363)
+speed = 600.0
 
 [node name="Target" parent="." unique_id=1627344123 instance=ExtResource("2_bo1nx")]
 position = Vector2(935, 132)
@@ -47,18 +48,45 @@ theme_override_font_sizes/font_size = 58
 text = "Game Over"
 
 [node name="RestartButton" type="Button" parent="HUD" unique_id=1496058745]
+process_mode = 3
 visible = false
 anchors_preset = -1
 anchor_left = 0.532
 anchor_top = 0.60300004
 anchor_right = 0.532
 anchor_bottom = 0.60300004
-offset_left = -3.8640137
-offset_top = -3.7440186
-offset_right = 4.1359863
-offset_bottom = 4.2559814
+offset_left = -92.86401
+offset_top = 15.255981
+offset_right = 94.13599
+offset_bottom = 79.25598
+text = "RESTART"
 
 [node name="Obstacle" parent="." unique_id=607625958 instance=ExtResource("4_jjvhh")]
-position = Vector2(239, 248)
+position = Vector2(79, 554)
+
+[node name="Obstacle2" parent="." unique_id=408532392 instance=ExtResource("4_jjvhh")]
+position = Vector2(484, 67)
+speed = 300.0
+
+[node name="Obstacle3" parent="." unique_id=838123629 instance=ExtResource("4_jjvhh")]
+position = Vector2(1015, 390)
+speed = 400.0
+
+[node name="Obstacle4" parent="." unique_id=203703558 instance=ExtResource("4_jjvhh")]
+position = Vector2(871, 572)
+speed = 500.0
+
+[node name="Obstacle5" parent="." unique_id=1498144627 instance=ExtResource("4_jjvhh")]
+position = Vector2(784, 403)
+speed = 600.0
+
+[node name="Obstacle6" parent="." unique_id=1785404156 instance=ExtResource("4_jjvhh")]
+position = Vector2(464, 563)
+speed = 800.0
 
 [connection signal="pressed" from="HUD/RestartButton" to="." method="_on_restart_button_pressed"]
+[connection signal="hit" from="Obstacle2" to="." method="_on_obstacle_2_hit"]
+[connection signal="hit" from="Obstacle3" to="." method="_on_obstacle_3_hit"]
+[connection signal="hit" from="Obstacle4" to="." method="_on_obstacle_4_hit"]
+[connection signal="hit" from="Obstacle5" to="." method="_on_obstacle_5_hit"]
+[connection signal="hit" from="Obstacle6" to="." method="_on_obstacle_6_hit"]
