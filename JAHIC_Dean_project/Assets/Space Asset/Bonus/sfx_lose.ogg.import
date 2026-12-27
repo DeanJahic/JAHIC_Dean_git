@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ctx5we8yjpuqm"
+path="res://.godot/imported/sfx_lose.ogg-d024b133f6c5da1847890c2c9e20a72a.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Space Asset/Bonus/sfx_lose.ogg"
+dest_files=["res://.godot/imported/sfx_lose.ogg-d024b133f6c5da1847890c2c9e20a72a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

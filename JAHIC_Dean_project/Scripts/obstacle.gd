@@ -21,7 +21,8 @@ func _physics_process(delta: float) -> void:
 	if position.y < 28 or position.y > 648 -28 :
 		direction.y = -direction.y
 	
-
+	#rotation de l'obstacle pour le rendre plus vivant
+	rotation += delta * 0.5
 
 func _on_body_entered(body: Node2D) -> void:
 	

@@ -11,6 +11,7 @@ var state: State = State.PLAYING
 @onready var restart_button: Button = $HUD/RestartButton
 
 
+
 #Tableau de position possible pour les cibles.
 var positions: Array[Vector2] = [Vector2(150, 150),Vector2(900, 150),Vector2(150, 500),Vector2(900, 500),Vector2(576, 120),Vector2(576, 540),]
 
@@ -76,9 +77,11 @@ func _on_restart_button_pressed() -> void:
 	pass # Replace with function body.
 
 func _game_over() -> void:
+	$GameOver.play()
 	state = State.GAME_OVER
 	game_over_label.visible = true
 	restart_button.visible = true
+	
 	#on met en pause le jeu
 	get_tree().paused = true
 

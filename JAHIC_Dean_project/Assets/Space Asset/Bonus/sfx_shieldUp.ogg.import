@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d2kfmapt7ah0k"
+path="res://.godot/imported/sfx_shieldUp.ogg-3cc7ab145a5272418deae5cd0c0fc264.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/Space Asset/Bonus/sfx_shieldUp.ogg"
+dest_files=["res://.godot/imported/sfx_shieldUp.ogg-3cc7ab145a5272418deae5cd0c0fc264.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

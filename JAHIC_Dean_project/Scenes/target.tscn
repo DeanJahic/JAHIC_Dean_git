@@ -1,21 +1,22 @@
 [gd_scene format=3 uid="uid://c6jow8vwjjm2k"]
 
 [ext_resource type="Script" uid="uid://hfkhewjh3dv0" path="res://Scripts/target.gd" id="1_vq1qf"]
-[ext_resource type="Texture2D" uid="uid://ckkis7yjuabwo" path="res://Assets/PNG/Coins/coin_12.png" id="2_ls7vh"]
+[ext_resource type="Texture2D" uid="uid://drham87oh7nfe" path="res://Assets/Space Asset/PNG/Power-ups/star_gold.png" id="2_ls7vh"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
-radius = 24.0
+radius = 21.0
 
 [node name="Target" type="Area2D" unique_id=1627344123]
 script = ExtResource("1_vq1qf")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1310312138]
 modulate = Color(0.65217906, 0.6194803, 0.6116183, 1)
-self_modulate = Color(1, 0.3727917, 0.56859547, 1)
-scale = Vector2(0.4, 0.4)
+self_modulate = Color(0.6276617, 0.62766176, 0.6276617, 1)
+scale = Vector2(1.5, 1.5)
 texture = ExtResource("2_ls7vh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=81789329]
+position = Vector2(0, 2)
 shape = SubResource("CircleShape2D_g4v7s")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
